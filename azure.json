@@ -1,6 +1,6 @@
 {
   "provider": "Azure",
-  "last_updated": "2026-11-16",
+  "last_updated": "2026-11-23",
   "region": "Sweden Central",
   "currency": "USD",
   "models": [
@@ -21,6 +21,90 @@
             "input": 5.5,
             "cached_input": 0.55,
             "output": 33.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "GPT-6.2 Astra (short context)",
+      "deployments": [
+        {
+          "type": "Global",
+          "pricing_1m_tokens": {
+            "input": 8.0,
+            "cached_input": 0.4,
+            "output": 40.0
+          }
+        },
+        {
+          "type": "Data Zone",
+          "pricing_1m_tokens": {
+            "input": 9.6,
+            "cached_input": 0.48,
+            "output": 48.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "GPT-6.2 Astra (long context)",
+      "deployments": [
+        {
+          "type": "Global",
+          "pricing_1m_tokens": {
+            "input": 16.0,
+            "cached_input": 0.8,
+            "output": 60.0
+          }
+        },
+        {
+          "type": "Data Zone",
+          "pricing_1m_tokens": {
+            "input": 19.2,
+            "cached_input": 0.96,
+            "output": 72.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "GPT-6.2 Sol (short context)",
+      "deployments": [
+        {
+          "type": "Global",
+          "pricing_1m_tokens": {
+            "input": 2.0,
+            "cached_input": 0.1,
+            "output": 10.0
+          }
+        },
+        {
+          "type": "Data Zone",
+          "pricing_1m_tokens": {
+            "input": 2.4,
+            "cached_input": 0.12,
+            "output": 12.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "GPT-6.2 Sol (long context)",
+      "deployments": [
+        {
+          "type": "Global",
+          "pricing_1m_tokens": {
+            "input": 4.0,
+            "cached_input": 0.2,
+            "output": 15.0
+          }
+        },
+        {
+          "type": "Data Zone",
+          "pricing_1m_tokens": {
+            "input": 4.8,
+            "cached_input": 0.24,
+            "output": 18.0
           }
         }
       ]

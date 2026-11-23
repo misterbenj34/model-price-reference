@@ -1,5 +1,11 @@
 # Pricing Changelog
 
+### 2026-11-23
+- **Azure - GPT-6.2 Astra (short context)**: New model added.
+- **Azure - GPT-6.2 Astra (long context)**: New model added.
+- **Azure - GPT-6.2 Sol (short context)**: New model added.
+- **Azure - GPT-6.2 Sol (long context)**: New model added.
+
 ### 2026-11-16
 - **AWS - Anthropic Claude Fable 5.2**: New model added.
 - **AWS - Anthropic Claude Mythos 5.2****: New model added.
